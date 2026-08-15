@@ -13,9 +13,9 @@ memory, and grows selected moments through five distinct processes:
 - **Tide** — a twelve-voice drifting delay field;
 - **Bloom** — a sixteen-line Hadamard feedback-network space.
 
-ECHOTROPH covers the performance jobs of granular pedals without copying proprietary firmware,
-factory content, product topology, names, artwork, or trade dress. It is not affiliated with SOMA
-Laboratory, Hologram Electronics, or any other hardware maker.
+Inspired by the expressive immediacy of hardware effects pedals, ECHOTROPH brings tactile,
+performance-focused sound design into modern DAWs with automation, project recall, deterministic
+rendering, and an original visual and musical identity.
 
 ## Project state
 

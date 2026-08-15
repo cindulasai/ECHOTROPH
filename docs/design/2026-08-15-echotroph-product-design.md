@@ -10,9 +10,9 @@
 
 ECHOTROPH is a living-memory audio effect. It listens for change inside sustained sound,
 remembers musically distinctive moments, and grows them into micro-loops, grain swarms,
-spliced hybrids, drifting delay structures, and diffuse spaces. It is intended to cover the
-performance jobs of a granular looper pedal while remaining an original instrument rather than
-a software copy of any hardware.
+spliced hybrids, drifting delay structures, and diffuse spaces. Inspired by the immediacy of
+hardware effects pedals, it is a DAW-native instrument with its own DSP, interaction model, and
+visual identity.
 
 The default experience is designed for a Lyra-8: connect the synth to an interface, insert the
 plug-in, select an organism, and move one central surface from recent/stable to deep/feral. A
@@ -45,8 +45,8 @@ useful transformation must be reachable in under sixty seconds.
 
 ### Not in version 1
 
-- Microcosm, Strymon, or other factory preset reproduction.
-- A copy of another product's algorithm count, modes, control labels, or visual layout.
+- Matching another manufacturer's factory presets.
+- Matching another product's algorithm count, modes, control labels, or visual layout.
 - AAX, VST2, mobile, cloud accounts, telemetry, or online activation.
 - A promise of sample-identical behavior to proprietary hardware.
 - Automatic mastering or a limiter that hides unsafe preset design.

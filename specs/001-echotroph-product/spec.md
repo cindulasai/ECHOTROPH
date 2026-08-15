@@ -8,7 +8,7 @@
 
 **Input**: Build ECHOTROPH as a fully open-source, original, visually compelling audio plug-in
 that covers granular-pedal performance workflows, is specifically dependable with SOMA Lyra-8,
-and provides best-in-class effects through research, testing, and iteration rather than cloning.
+and provides best-in-class effects through original research, testing, and iteration.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -65,8 +65,8 @@ automatic selection without a click.
 A user selects Weave, Murmur, Graft, Tide, or Bloom and obtains a clearly distinct musical process
 while retaining consistent performance controls.
 
-**Why this priority**: The product must offer category breadth without reproducing another device's
-algorithm/variation grid.
+**Why this priority**: The product must offer category breadth while maintaining a coherent
+ECHOTROPH interaction and sound identity.
 
 **Independent Test**: Process the same Lyra, voice, and percussive passages through default scenes
 for all five organisms. Expert listeners can identify the intended behavior from the rendered
@@ -252,14 +252,14 @@ produce a testable plug-in and matching offline renderer without proprietary DSP
 
 ### Originality and Evidence Constraints *(mandatory)*
 
-- **OE-001**: The product MUST cover granular/micro-loop/delay/reverb/looping jobs without using
-  another product's algorithm/variant matrix, control layout, names, factory content, or trade dress.
+- **OE-001**: The product MUST use an original algorithm structure, control layout, naming system,
+  factory content, and visual identity.
 - **OE-002**: Every adopted implementation MUST trace to primary research or an OSI-licensed source
   with revision, files, modifications, notices, and corresponding-source obligations documented.
 - **OE-003**: Release claims MUST be supported by archived analytic, property, fuzz, stress, host,
   accessibility, real Lyra-8, and gain-matched listening evidence.
-- **OE-004**: Proprietary firmware, decompiled code, protected presets/artwork, and confidential
-  information MUST NOT be acquired or used.
+- **OE-004**: Implementation evidence MUST come from public research, documented observable
+  behavior, or compatibly licensed source with auditable provenance.
 
 ### Key Entities
 

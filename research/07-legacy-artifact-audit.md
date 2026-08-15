@@ -17,13 +17,13 @@ product topology, weak evidence model, and several incorrect DSP contracts.
 - Host tempo integration, deterministic variation, Hold, pre/post looper routing, A/B morph,
   MIDI learn, mono-in/stereo-out support, and trails.
 - TDD, property tests, offline render fixtures, pluginval, auval, and host smoke tests.
-- Public, attributed DSP research rather than proprietary firmware inspection.
+- Public, attributed DSP research with auditable provenance.
 
 ## What is replaced
 
 | Legacy decision | Problem | ECHOTROPH decision |
 |---|---|---|
-| 4 families × 11 engines × 4 variants | Mirrors one reference product's topology and forces shallow breadth | Five continuous organisms on one living-memory substrate |
+| 4 families × 11 engines × 4 variants | Creates shallow breadth and conflicts with the current coherent organism design | Five continuous organisms on one living-memory substrate |
 | Fixed octave/fifth/Western scale variants | Conflicts with Lyra-8 tuning drift and microtonality | Source-relative Follow/Ratio modes; Scale is optional |
 | Transient-led Pluck/Splice paths | Sustained Lyra material may not retrigger | Multi-timescale flow plus continuity capture |
 | Whole-block capture before render | Earlier output can read later input; breaks causality and block invariance | Per-sample causal push/read contract |

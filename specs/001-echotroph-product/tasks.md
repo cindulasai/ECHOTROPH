@@ -175,7 +175,7 @@ records/checksums, build artifacts, run tests, and reproduce the evidence manife
 - [ ] T096 Conduct 10-person first-use transformation/scene usability study and record anonymized outcomes in `docs/evidence/usability-report.md` (SC-001, SC-002)
 - [ ] T097 Conduct gain-matched organism blind review and resolve failures in `docs/evidence/organism-review.md` (SC-003)
 - [ ] T098 Conduct documented real Lyra-8 hardware validation for every corpus category in `docs/evidence/lyra-session-report.md` (SC-008)
-- [ ] T099 Audit clean-room originality, prohibited-source exclusion, trade dress, every public claim, dependency, state ID, manual instruction, and corresponding-source artifact in `docs/evidence/release-audit.md` (OE-001, OE-002, OE-003, OE-004, SC-009, SC-010)
+- [ ] T099 Audit originality, public-claim accuracy, dependency provenance, state IDs, manual instructions, and corresponding-source artifacts in `docs/evidence/release-audit.md` (OE-001, OE-002, OE-003, OE-004, SC-009, SC-010)
 - [ ] T100 Publish only passed features/measurements and known limitations in `CHANGELOG.md`, `docs/manual/index.md`, and `docs/evidence/release-summary.md`
 
 ## Dependencies and ordering

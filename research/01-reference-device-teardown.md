@@ -28,18 +28,16 @@ stereo process whose mono sum remains strong.
 
 Synthetic signals supplement these recordings but cannot certify Lyra compatibility.
 
-## 2. Hardware-pedal jobs to cover
+## 2. Hardware-pedal workflows translated into software
 
-The [official Microcosm product page](https://www.hologramelectronics.com/pages/microcosm) and
-[official support page](https://www.hologramelectronics.com/pages/support) establish the category's
-musical jobs: immediate micro-loop/granular transformation, tempo-aware repetition, hold/freeze,
-stereo ambience, phrase looping, MIDI/expression control, and a compact macro-first surface. The
-published device currently processes 48 kHz/24-bit audio and can create stereo output from mono.
+Hardware effects pedals have established a compact performance language around immediate
+micro-loop and granular transformation, tempo-aware repetition, hold and freeze gestures, stereo
+ambience, phrase looping, expression control, and macro-first interaction.
 
-ECHOTROPH targets these jobs, not the proprietary implementations, names, preset topology, panel,
-or exact sound. Public manuals may define compatibility scenarios; they are not source code.
+ECHOTROPH translates those broad workflow ideas into an original DAW-native instrument with
+automation, deterministic rendering, project recall, and an accessible scalable interface.
 
-### Replacement outcomes
+### Performance outcomes
 
 1. A performer can turn a continuous Lyra drone into evolving texture without retriggering notes.
 2. A phrase can be captured before the effect and transformed while it loops.
@@ -61,13 +59,13 @@ or exact sound. Public manuals may define compatibility scenarios; they are not 
 - Stereo widening can disappear or comb when summed. ECHOTROPH keeps a protected mid path and tests
   correlation/mono sum.
 
-## 4. Adjacent inspiration without copying
+## 4. Adjacent hardware and open-source inspiration
 
 The [SOMA Cosmos manual/specification page](https://somasynths.com/cosmos_specs-manual/) describes a
 44.7-second memory instrument oriented around drifting, non-loop-like repetition. Its lesson is
-that recurrence can remain playable without a short obvious loop. ECHOTROPH reaches a different
-design through keyed memory salience, phase relationships, descriptor-driven selection, and host
-integration; it does not reproduce Cosmos firmware or control behavior.
+that recurrence can remain playable without a short obvious loop. ECHOTROPH develops that idea
+through keyed memory salience, phase relationships, descriptor-driven selection, and host
+integration.
 
 Mutable Instruments' [Clouds manual](https://pichenettes.github.io/mutable-instruments-documentation/modules/clouds/manual/)
 demonstrates why live rolling-buffer granulation and freeze are powerful. ECHOTROPH differs by
@@ -76,7 +74,7 @@ continuity capture.
 
 ## 5. Product language
 
-Marketing may accurately say “living-memory granular and temporal effect,” “designed for sustained
-synths including Lyra-8,” and “covers granular-pedal performance workflows.” It must not say or
-imply official Hologram, Strymon, SOMA, or Mutable Instruments affiliation. The Lyra-8 name is used
-descriptively in documentation and compatibility testing; ECHOTROPH remains a separate project.
+Public language should describe ECHOTROPH on its own terms: “living-memory granular and temporal
+effect,” “designed for sustained synths including Lyra-8,” and “inspired by hardware-pedal
+performance workflows.” Product claims should focus on ECHOTROPH's own features and measured
+evidence.

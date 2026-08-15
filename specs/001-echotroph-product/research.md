@@ -5,15 +5,15 @@ This file resolves implementation-planning questions. Detailed evidence and prim
 
 ## Decision 1 — Original living-memory topology
 
-**Decision:** One causal memory substrate feeds five continuous organisms rather than reproducing a
-reference pedal's algorithm/variation grid.
+**Decision:** One causal memory substrate feeds five continuous organisms organized as a coherent
+ECHOTROPH architecture.
 
 **Rationale:** It covers the intended musical jobs while giving ECHOTROPH a coherent identity,
-shared performance language, bounded architecture, and clean-room separation.
+shared performance language, bounded architecture, and original identity.
 
-**Alternatives considered:** direct behavioral clone (rejected for originality and unverifiability),
-large menu of shallow engines (rejected for usability/quality), generic grain cloud (insufficient
-identity and coverage).
+**Alternatives considered:** reference-shaped mode grid (rejected for weak identity and
+unverifiability), large menu of shallow engines (rejected for usability/quality), generic grain
+cloud (insufficient identity and coverage).
 
 ## Decision 2 — Lyra-first capture
 
@@ -76,8 +76,8 @@ selective-source candidates, never an engine bundle.
 **Rationale:** Local bounded code minimizes licensing, integration, allocation, and identity risk.
 Selective reuse remains available when measured quality benefit is material.
 
-**Alternatives considered:** copying five open-source engines, proprietary SDKs, inventing every
-primitive without consulting proven research.
+**Alternatives considered:** bundling five unrelated engines, source-incomplete SDKs, inventing
+every primitive without consulting proven research.
 
 ## Decision 8 — Native accessible interface
 
@@ -109,4 +109,3 @@ enforceable. Format scope matches primary hosts without diluting validation.
 
 **Alternatives considered:** permissive project license while incorporating copyleft DSP, commercial
 JUCE path, AAX/mobile/Linux scope in v1.
-

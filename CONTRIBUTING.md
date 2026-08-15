@@ -1,8 +1,8 @@
 # Contributing to ECHOTROPH
 
-ECHOTROPH accepts original, reviewable work that preserves its clean-room design. Do not submit
-proprietary firmware, decompiled code, copied factory content, traced artwork, confidential
-measurements, or code whose license is incompatible with AGPL-3.0-or-later.
+ECHOTROPH accepts original, reviewable work developed from public research and compatibly licensed
+sources with recorded provenance. Contributions must be independently explainable and compatible
+with AGPL-3.0-or-later.
 
 Before opening a change:
 

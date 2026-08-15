@@ -100,7 +100,7 @@ checksum inspection. Any failure blocks the package.
 
 Run sanitizers, state/parameter/input fuzz, two-hour maximum automation/feedback/editor soaks, CPU
 and memory measurement, accessibility scripts, host matrix, real Lyra, usability, listening,
-provenance, clean-room/prohibited-source/trade-dress, and exact-source checks. Audit every public
+provenance, originality, licensing, and exact-source checks. Audit every public
 claim against a passing artifact. Publish
 actual limits and known weaknesses; withhold any unsupported “best,” “replacement,” “zero latency,”
 or “Lyra-validated” wording.

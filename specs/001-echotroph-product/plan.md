@@ -56,7 +56,7 @@ outperform or derisk the local baseline under real-time and listening gates
 
 *Pre-research and post-design gate: PASS.*
 
-- [x] Clean-room originality and provenance are documented in Research 03, 05, and OE requirements.
+- [x] Originality and provenance are documented in Research 03, 05, and OE requirements.
 - [x] Flow-aware continuity and source-relative pitch cover sustained/noisy/microtonal sources.
 - [x] Fixed resource bounds and forbidden callback operations are specified.
 - [x] Per-sample push/analyze/render order and future-sample mutation tests enforce causality.
@@ -186,4 +186,3 @@ records resolve all constitution constraints. No complexity waiver is required.
 ## Complexity Tracking
 
 No constitution violations or justified exceptions.
-

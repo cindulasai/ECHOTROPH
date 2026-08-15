@@ -56,7 +56,6 @@ and accessible interaction
 
 - [x] CHK033 Are the audio interface and real-hardware-session assumptions clearly separated from plug-in capabilities? [Assumption, Spec §Assumptions]
 - [x] CHK034 Are dependency adoption criteria documented beyond source availability alone? [Dependency, Spec §OE-002; Research 05]
-- [x] CHK035 Are prohibited proprietary inputs, copied topology/content, and trade dress explicit? [Boundary, Spec §OE-001/OE-004]
+- [x] CHK035 Are original topology/content requirements and provenance boundaries explicit? [Boundary, Spec §OE-001/OE-004]
 - [x] CHK036 Are subjective quality targets separated from verified release claims and objective correctness gates? [Clarity, Spec §OE-003; Assumptions]
 - [x] CHK037 Is trademark clearance documented as a release gate rather than treated as completed? [Assumption, Spec §Assumptions]
-

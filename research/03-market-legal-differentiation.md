@@ -5,11 +5,11 @@
 
 ## 1. Original product position
 
-ECHOTROPH is not “Microcosm in software.” It is an open-source living-memory instrument for
-sustained and unstable sound sources. It covers the category workflow with five continuous
-organisms, descriptor-indexed memory, source-relative pitch, a truthful memory interface, and a
-gesture recorder. The design deliberately avoids the reference product's family/algorithm/variant
-counts, control layout, factory content, branding, and visual language.
+ECHOTROPH is an original open-source living-memory instrument for sustained and unstable sound
+sources. It brings the immediacy of hardware effects workflows into a DAW-native environment with
+five continuous organisms, descriptor-indexed memory, source-relative pitch, a truthful memory
+interface, and a gesture recorder. Its identity comes from this integrated system and its own
+visual and control language.
 
 Current commercial competitors already cover many isolated ideas:
 
@@ -25,15 +25,15 @@ Current commercial competitors already cover many isolated ideas:
 Therefore, a generic grain cloud, XY pad, random button, looper, or A/B morph is not sufficient
 differentiation. The integrated living-memory model and Lyra-first behavior are the product.
 
-## 2. Clean-room boundary
+## 2. Originality and provenance boundary
 
-- Never obtain or inspect proprietary firmware, decompiled code, factory preset data, captured
-  proprietary impulse responses, protected graphics, or confidential service information.
+- Implementation inputs are limited to public research, documented observable workflows, and
+  compatibly licensed source with exact provenance.
 - Public product pages and manuals may define user-observable jobs and test scenarios.
 - Research papers and compatibly licensed repositories may supply algorithms or code with exact
   provenance and attribution.
-- No hardware preset is matched by name or ear. Listening comparisons evaluate general qualities
-  such as continuity, click behavior, density, decay, stereo stability, and playability.
+- Listening evaluations measure general qualities such as continuity, click behavior, density,
+  decay, stereo stability, and playability.
 - Original names, parameter topology, default values, preset content, icons, colors, and layout are
   mandatory.
 
@@ -66,7 +66,7 @@ Rejected names:
 - **Mycelia:** already used by music organizations and marks.
 - **Lyracosm:** directly combines two reference-product identities and is already the title of a
   2024 electronic EP ([Apple Music](https://music.apple.com/tw/album/lyracosm-ep/1725924358)).
-- Names derived from published Microcosm algorithms or trade dress.
+- Names derived too directly from existing product identities or published mode names.
 
 ## 5. Durable differentiators
 
@@ -83,6 +83,6 @@ Rejected names:
 
 ## 6. Release-language gate
 
-No public release may claim “100%,” “best,” “zero latency,” “Lyra-validated,” or “replacement”
-without archived acceptance evidence. Safer truthful language is “designed to cover granular-pedal
-performance workflows” and “validated with the documented Lyra-8 corpus” after that session occurs.
+Public releases describe only features and results supported by archived acceptance evidence.
+Suitable language includes “inspired by hardware-pedal performance workflows” and, after the
+required session occurs, “validated with the documented Lyra-8 corpus.”

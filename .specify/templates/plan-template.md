@@ -48,7 +48,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-- [ ] Clean-room originality and provenance are documented.
+- [ ] Originality and provenance are documented.
 - [ ] The behavior works on sustained/noisy/microtonal sources without transient dependence.
 - [ ] Audio-thread work is fixed and allocation/lock/I/O-free after preparation.
 - [ ] Processing is sample-causal and invariant to host block partitioning.

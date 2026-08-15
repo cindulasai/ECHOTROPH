@@ -81,8 +81,9 @@ The feature specification's `SC-001` through `SC-010` are binding. In plain lang
 
 ## 6. Explicit non-goals for version 1
 
-- copying another device's algorithm/variation grid, panel, names, content, or physical workflow;
-- matching secret firmware or claiming 100% equivalence;
+- product architecture constrained by another device's algorithm grid, panel, names, content, or
+  physical workflow;
+- unverified claims of exact hardware equivalence;
 - mandatory MIDI, tuning detection, online accounts, telemetry, cloud presets, or activation;
 - unbounded convolution, neural inference, background downloading, or dynamic audio-thread work;
 - mobile formats, AAX, CLAP, Linux release packaging, or a hardware enclosure;
@@ -95,4 +96,3 @@ The feature specification's `SC-001` through `SC-010` are binding. In plain lang
 - “Best,” “replacement,” “zero latency,” and similar claims remain prohibited without the specific
   supporting evidence defined by the constitution.
 - A distributable binary is not complete without corresponding source and dependency notices.
-

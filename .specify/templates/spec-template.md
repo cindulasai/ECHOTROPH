@@ -107,7 +107,7 @@
 
 ### Originality and Evidence Constraints *(mandatory)*
 
-- **OE-001**: [Identify public behavior being covered without copying protected expression]
+- **OE-001**: [Identify the intended public behavior and the project's original expression]
 - **OE-002**: [Identify primary sources, OSI licenses, modifications, corresponding-source and notice obligations]
 - **OE-003**: [Define what measurement, host, Lyra-8, and listening evidence is required before claims]
 

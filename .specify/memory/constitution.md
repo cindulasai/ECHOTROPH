@@ -22,16 +22,14 @@ Sync Impact Report
 
 ### I. Original Work with Auditable Provenance
 
-ECHOTROPH MUST be an original instrument, not a firmware, preset, interface, naming, or
-trade-dress clone. Product code MUST be written from documented public techniques, primary
-research, compatibly licensed dependencies, and independently derived behavior. Every
+ECHOTROPH MUST maintain an original identity across its sound, interaction model, presets,
+naming, and visual design. Product code MUST be developed from documented public techniques,
+primary research, compatibly licensed dependencies, and independently designed behavior. Every
 adopted external technique or code dependency MUST have a provenance record containing its
 source, author, license, version or commit, intended use, modifications, and attribution
 obligations. ECHOTROPH and its complete buildable source MUST remain open source. Compatible
-MIT, BSD, ISC, Apache, GPL, and AGPL code may be incorporated under its terms; proprietary or
-source-incomplete dependencies MUST NOT enter the release build. Proprietary Strymon, Hologram
-Electronics, or other pedal code, firmware, factory presets, and protected artwork MUST NOT be
-acquired, inspected, or imitated.
+MIT, BSD, ISC, Apache, GPL, and AGPL code may be incorporated under its terms. Release dependencies
+MUST provide complete source, compatible licensing, and auditable provenance.
 
 ### II. Lyra-First Musical Stewardship
 
@@ -100,9 +98,8 @@ The project MUST distinguish targets from verified results. Terms such as "zero 
 until the corresponding acceptance gate passes and evidence is archived. Dependencies MUST be
 pinned, checksummed where practical, reviewed for maintenance and license compatibility, and
 recorded in a third-party notices file together with local modifications. A dependency is accepted
-only when it materially improves verified quality or reduces risk; copying five engines is not a
-quality strategy. Source availability does not remove the obligation to design a coherent,
-original instrument.
+only when it materially improves verified quality or reduces risk. The final system MUST remain a
+coherent original instrument rather than an aggregation of unrelated engines.
 
 ## Product and Engineering Constraints
 

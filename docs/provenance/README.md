@@ -5,5 +5,4 @@ being public is insufficient: the license must be OSI-approved and AGPL-distribu
 the implementation must satisfy originality, real-time, causality, state, and measured quality gates.
 
 Records use `record-template.yml`. `status: adopted` requires two reviewers for release-critical DSP.
-Study-only sources cannot be copied into `src/`.
-
+Study-only sources remain research references and are not incorporated into `src/`.

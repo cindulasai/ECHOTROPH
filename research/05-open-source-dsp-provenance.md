@@ -1,13 +1,13 @@
 # Research 05 — Open-Source DSP Evaluation and Provenance Register
 
 **Verified:** 2026-08-15  
-**Policy:** Evaluation does not authorize automatic copying; adopted code needs an exact revision
+**Policy:** Every adopted source requires an exact revision, license review, and provenance record
 
 ## 1. Shortlist
 
 | Project | Strength | License | ECHOTROPH decision |
 |---|---|---|---|
-| [Mutable Instruments Clouds](https://pichenettes.github.io/mutable-instruments-documentation/modules/clouds/open_source/) | Real-time rolling-buffer granulation and freeze under embedded constraints | MIT | Study and benchmark. Do not port the full engine or use its name/presets; ECHOTROPH memory/cluster model remains original. |
+| [Mutable Instruments Clouds](https://pichenettes.github.io/mutable-instruments-documentation/modules/clouds/open_source/) | Real-time rolling-buffer granulation and freeze under embedded constraints | MIT | Study and benchmark; ECHOTROPH's memory and cluster model remains original. |
 | [Signalsmith Stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) | Modern polyphonic pitch/time processing, phase relationships, formant options | MIT | Candidate pinned dependency for Graft Deep mode after allocation, latency, automation, reset, and block-invariance audit. |
 | [CloudSeedCore](https://github.com/GhostNoteAudio/CloudSeedCore) | Lush modulated algorithmic reverb, reusable core | MIT | Benchmark density/decay/modulation. Bloom remains a velvet-network design; no need to ship a second generic reverb initially. |
 | [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) / Freeverb3 | Mature open reverb suite and useful test references | GPL-3.0 | Benchmark only for v1; importing the full suite would add breadth without product coherence. |
@@ -48,7 +48,7 @@ Before code from a candidate is vendored or linked, add a row containing:
 |---|---|
 | Repository and author | Canonical upstream URL and credited authors |
 | Revision | Immutable tag and commit hash |
-| License | SPDX identifier plus copied license text |
+| License | SPDX identifier plus included license text |
 | Files used | Exact paths, not “library” |
 | Modifications | Patch list and reason |
 | Runtime audit | Allocation, locks, globals, exceptions, latency, tail, reset, maximum work |

@@ -1,7 +1,7 @@
 # ECHOTROPH Plan Index
 
 The former Mycelia plans were removed because they specified a non-causal block-prewrite engine and
-a copied 11×4 topology. The binding execution graph is now:
+a mode-heavy 11×4 topology inconsistent with the current design. The binding execution graph is now:
 
 1. [`../specs/001-echotroph-product/plan.md`](../specs/001-echotroph-product/plan.md) — architecture,
    phases, budgets, and gates.
@@ -17,4 +17,3 @@ a copied 11×4 topology. The binding execution graph is now:
 Execution rule: start with the smallest failing test named by a task; make it pass with the smallest
 bounded production change; refactor while green; run the affected suite and phase gate before moving
 forward. A checkbox is evidence-backed state, not an estimate.
-
