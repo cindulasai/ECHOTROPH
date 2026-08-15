@@ -1,0 +1,86 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "dev",
+      "displayName": "ECHOTROPH development",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/dev",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "ECHOTROPH_BUILD_TESTS": "ON",
+        "ECHOTROPH_BUILD_PLUGIN": "OFF",
+        "ECHOTROPH_SANITIZERS": ""
+      }
+    },
+    {
+      "name": "dev-sanitize",
+      "inherits": "dev",
+      "displayName": "ECHOTROPH development with UBSan",
+      "binaryDir": "${sourceDir}/build/dev-sanitize",
+      "cacheVariables": {
+        "ECHOTROPH_SANITIZERS": "undefined"
+      }
+    },
+    {
+      "name": "dev-address",
+      "inherits": "dev",
+      "displayName": "ECHOTROPH development with ASan/UBSan",
+      "binaryDir": "${sourceDir}/build/dev-address",
+      "cacheVariables": {
+        "ECHOTROPH_SANITIZERS": "address,undefined"
+      }
+    },
+    {
+      "name": "release",
+      "displayName": "ECHOTROPH release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "ECHOTROPH_BUILD_TESTS": "ON",
+        "ECHOTROPH_BUILD_PLUGIN": "ON",
+        "ECHOTROPH_SANITIZERS": ""
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "dev", "configurePreset": "dev" },
+    { "name": "dev-sanitize", "configurePreset": "dev-sanitize" },
+    { "name": "dev-address", "configurePreset": "dev-address" },
+    { "name": "release", "configurePreset": "release" }
+  ],
+  "testPresets": [
+    {
+      "name": "dev",
+      "configurePreset": "dev",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
+    },
+    {
+      "name": "dev-sanitize",
+      "configurePreset": "dev-sanitize",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
+    },
+    {
+      "name": "dev-address",
+      "configurePreset": "dev-address",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
+    },
+    {
+      "name": "release",
+      "configurePreset": "release",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
+    }
+  ]
+}

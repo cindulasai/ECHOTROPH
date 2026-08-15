@@ -1,0 +1,22 @@
+schema: 1
+name: ""
+status: proposed # proposed | study-only | evaluating | adopted | rejected
+upstream_url: ""
+authors: []
+license_spdx: ""
+version_or_commit: ""
+resolved_commit: ""
+included_files: []
+purpose: ""
+public_techniques: []
+modifications: []
+notices: []
+distribution_obligations: []
+clean_room_notes: ""
+realtime_evidence: []
+determinism_evidence: []
+quality_evidence: []
+decision: ""
+reviewers: []
+reviewed_at: ""
+

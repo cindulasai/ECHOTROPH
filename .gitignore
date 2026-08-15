@@ -1,0 +1,9 @@
+/build/
+/.cache/
+.DS_Store
+*.wav
+*.aiff
+*.aif
+!tests/fixtures/**/*.wav
+!tests/fixtures/**/*.aiff
+docs/evidence/generated/
