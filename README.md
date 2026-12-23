@@ -1,5 +1,7 @@
 # ECHOTROPH
 
+Free, open-source hobby project. No affiliation. Made with ❤️ for the love of music.
+
 ECHOTROPH is an original, fully open-source living-memory audio effect designed first for the
 sustained, noisy, microtonal output of SOMA Lyra-8. The current tested artifact is a macOS arm64
 VST3 development build; Windows VST3 and macOS AUv2 remain planned release targets.
